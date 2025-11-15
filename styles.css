@@ -1,0 +1,42 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f3f3f3;
+  }
+  
+  #main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  #title {
+    margin-bottom: 20px;
+  }
+  
+  #img-div {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+  }
+  
+  #image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* centers the image */
+  }
+  
+  #img-caption {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  
+  #tribute-info {
+    margin: 30px 0;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  
